@@ -1,6 +1,7 @@
 Welcome to the McvMovie wiki!
 
 Part One Questions:
+
 1)  When my application displays its first page, the method ConfigureAuth(app) gets called in class Startup.
 
 2)  My application is running on localhost:51801
